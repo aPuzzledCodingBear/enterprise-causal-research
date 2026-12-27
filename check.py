@@ -71,4 +71,49 @@ assert w25[5] < 0 < w26[5]
 assert w25[3] > 0 > w26[3] and w26[2]-w26[3] == 60218766
 print('paid change excluding payable adjustment change', w25[2]-w25[3], w26[2]-w26[3])
 print('price input, cash award liability change', 1820-1510, 151339-330836)
+
+# SEC net revenue tables, NT$ thousand. Columns: consolidated, wafer, N3, N5, N7, HPC, smartphone.
+q3=[989918318,860962390,198608328,323170791,117257604,558592346,296745654]
+nine=[2762963851,2370425365,546040622,867248267,334505513,1612970845,780316588]
+fy=[3809054272,3272553470,794341375,1179907181,459258062,2192931014,1110816364]
+q1=[1134103440,968112334,245950127,351196799,128849905,694743789,294121844]
+
+q4=diff(fy,nine)
+def full(q):
+ t,w,a,b,c,h,p=q
+ return q+[t-w,w-a-b-c,t-h-p]
+for q,n in zip([q3,q4,q1],[4085,3961,4174]):
+ print('level',full(q),'NTD per 12in equiv',round(q[1]/n,2),'N3+5+7 share',round(sum(q[2:5])/q[1]*100,3))
+for a,b,na,nb in [(q3,q4,4085,3961),(q4,q1,3961,4174)]:
+ t,w,x,y,z,h,p,o,r,k=diff(full(b),full(a))
+ assert t==h+p+k==w+o==x+y+z+r+o
+ volume=a[1]*(nb-na)/na
+ print('change',t,w,x,y,z,h,p,o,r,k,'wafer volume at prior average, residual',round(volume),round(w-volume),'HPC minus wafer change',h-w)
+ print('HPC x N3 feasible bounds',max(0,b[5]+b[2]-b[0]),min(b[5],b[2]))
+assert q4[2]>q1[2] and q1[3]>q4[3] and q1[5]>q4[5] and q1[6]<q4[6]
+assert q4[1]>q3[1] and q4[3]<q3[3]
+
+
+from datetime import date
+
+def subsidy(net):
+    return min(.15*net,500) if 0 < net <= 6000 else 0
+assert [subsidy(n) for n in [5999,6000,6001,8999]]==[500,500,0,0]
+assert 8999-6000==2999
+print('conditional at list, threshold control',[(n,subsidy(n)) for n in [5999,6000,6001,8999]])
+print('days from announcement of assurance to fiscal close',(date(2025,7,27)-date(2025,7,14)).days)
+assert 41.1 > 39.1
+print('DC sequential % from rounded values',100*(41.1/39.1-1))
+assert 1054378499+558592346==1612970845
+print('HPC Q3 relative to Q2, NT$ thousand, %',558592346-561155353,100*(558592346/561155353-1))
+assert -0.5<100*(558592346/561155353-1)<0
+print('A conditional OI threshold FX at 33 and 47.5%',463.42/33/.475)
+print('A managerial high corner GM 57.5 to 58.6 FX only threshold',29*(1+110/40/100))
+print('ex post Q3 guide FX deviation bp sensitivity',40*100*(29.91/29-1))
+assert 33*29*.475<463.42<33*29.91*.475
+assert 40*100*(29.91/29-1)<200
+
+assert (q4[2]-q1[2],q1[3]-q4[3],q1[5]-q4[5])==(2350626,38537885,114783620)
+assert q1[0]-q4[0]==88013019 and q4[0]-q3[0]==56172103
+assert q4[5]+q4[2]<q4[0] and q1[5]+q1[2]<q1[0]
 print("PASS")

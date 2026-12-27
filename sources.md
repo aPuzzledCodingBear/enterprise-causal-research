@@ -43,3 +43,49 @@
 - D5 [2026-02-10 一月营收](https://pr.tsmc.com/english/news/3284)
 - D6 [2026-02-10 董事会第 4 案](https://pr.tsmc.com/system/files/newspdf/attachment/ff0a650a64a68ff7d9a81ead13478001b1c04069/0210%20board%20meeting%20%28E%29_final_V2_wmn.pdf)
 - D7 [2026-05-12 董事会第 3 案](https://pr.tsmc.com/system/files/newspdf/attachment/c6f30497f723637b3980611ca07f8c0cbf24abde/0512%20board%20meeting%20%28E%29_final_wmn.pdf)
+
+## 经营网络与两次历史截点
+
+- E0 <https://www.sec.gov/Archives/edgar/data/1046179/000119312525083423/d896993d20f.htm>
+- E1 <https://esg.tsmc.com/en-US/articles/363>
+- E2 <https://pr.tsmc.com/english/news/3210>
+- E3 <https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm>
+- E4 <https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_91837a7980494ff8bf532b83605be99c.html>
+- E5a <https://www.apple.com/newsroom/2025/09/apple-debuts-iphone-17/>
+- N <https://www.ndrc.gov.cn/xwdt/ztzl/tddgmsbgxhxfpyjhx/gzdt/202501/t20250108_1395617.html> 第十一项
+- K <https://english.www.gov.cn/policies/latestreleases/202411/12/content_WS67331db5c6d0868f4e8ecd92.html>
+- I <https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17/>
+- J <https://www.apple.com.cn/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-cn/>
+- W <https://www.whitehouse.gov/releases/2025/03/another-historic-investment-secured-under-president-trump/>
+- F <https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2025-01/84aeb15bbe33894365d33f52e027c5268ba95dcf/TSMC%204Q24%20Transcript.pdf>
+- H <https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2026>
+- R <https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm>
+- S <https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm>
+- T4/T6 为 A3 的管理报告及法说，第 3–5 页。E0 见 2024 年报 Item 3，E1 见课程统计。A4 第 3–5、7、10 页。C3、C4 与 C5、D3 的 Net Revenue 按产品、平台、制程分列。M 系列为上游及下游资料。
+- M1 2025/7/30 微软 <https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast>
+- M2 2025/7/30 微软法说 <https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q4>
+- M3 7/16 ASML <https://www.asml.com/en/news/press-releases/2025/q2-2025-financial-results>
+- M4 7/24 SK <https://news.skhynix.com/en/sk-hynix-announces-2q25-financial-results/>
+- M6 5/28 英伟达 <https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2026>
+- M7 7/14 英伟达 <https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/>
+- P1 <https://www.twse.com.tw/exchangeReport/STOCK_DAY?date=20250901&response=json&stockNo=2330> ，2025 年 9 月末交易收盘。
+
+### 三季经营对照
+
+F1 为下列 10 月 16 日管理报告，E5 为 11 月 19 日英伟达业绩。
+
+- 2025-10-16 台积电 <https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-10/90cb476be2e8406ba477c417a552d36d632db5c3/3Q25ManagementReport.pdf> 及 A4 pp3–4,7
+- 2025-10-29 <https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/>
+- 2025-10-30 <https://www.sec.gov/Archives/edgar/data/320193/000032019325000077/a8-kex991q4202509272025.htm>
+- 2025-11-14 <https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm>
+- 2025-11-19 <https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026>
+- 2026-01-15 A6、A7 pp3,6,7,18。1/28 B4、1/29 B1、2/25 B2。
+- 2026-02-25 <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm> Manufacturing, lead times
+- 2026-02-26 <https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm> Note 21
+- 2026-04-16 <https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/qr/phase4_reports/2026-04/9f060092ba29ff3630cfdaefd67774026195e135/1Q26ManagementReport.pdf> pp1–2
+- 2026-04-16 <https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-04/3cef85204275f94fd111485cfdf4adb3c0263c45/TSMC%201Q26%20Transcript.pdf> N3 expansion、CoWoS 问答
+- 2026-04-16 <https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm> Annual capacity
+- 2026-04-23 <https://news.skhynix.com/en/q1-2026-business-results/>
+- 2026-05-01 <https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm> MD&A
+- 2026-05-15 <https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm> Note 20
+- 2026-05-20 <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm> MD&A, Revenue by market platform
