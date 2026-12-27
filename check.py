@@ -43,4 +43,32 @@ assert 304140-161333==142807
 assert (31.015/29.905-1)*5000 < 270
 if not __debug__:
     raise RuntimeError("Run without optimization to enable checks")
+# 同一规则复核两个跨年窗口。单位为千新台币。
+# 依次为半年、九月、全年累计购建及次年Q1购建，九月、全年及次年Q1新增，
+# 九月、全年及次年Q1承包商和设备商应付调整，九月及年末合同负债、
+# 次年Q1从年初余额确认的收入，九月、全年及次年Q1营收。
+def winter(year, paid, added, supplier, deferred, revenue):
+    half, nine, full, q1 = paid
+    q3, q4 = nine-half, full-nine
+    def quarter_change(row):
+        return row[2] - (row[1]-row[0])
+    out = (q4-q3, quarter_change(added), q1-q4, quarter_change(supplier),
+           deferred[1]-deferred[0], quarter_change(revenue))
+    print(year, 'paid Q4-Q3, additions Q1-Q4, paid Q1-Q4, payable adj change, CL change, sales Q1-Q4', out)
+    print('Q1 opening balance conversion %, share of sales %',
+          round(100*deferred[2]/deferred[1], 3), round(100*deferred[2]/revenue[2], 3))
+    return out
+
+w25 = winter(2025, (386979486,594058374,956006536,330826730),
+             (475365683,798507337,323484279), (49519008,-17988093,-2415721),
+             (86939340,89435361,43655565), (2025846521,2894307699,839253664))
+w26 = winter(2026, (628052531,915504525,1272410529,350762799),
+             (824745750,1160977750,414530014), (11357968,12550400,-65169539),
+             (45916467,49954384,11706743), (2762963851,3809054272,1134103440))
+for row in (w25, w26):
+    assert row[0] > 0 and row[1] > 0 and row[2] < 0 and row[4] > 0
+assert w25[5] < 0 < w26[5]
+assert w25[3] > 0 > w26[3] and w26[2]-w26[3] == 60218766
+print('paid change excluding payable adjustment change', w25[2]-w25[3], w26[2]-w26[3])
+print('price input, cash award liability change', 1820-1510, 151339-330836)
 print("PASS")

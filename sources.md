@@ -30,3 +30,16 @@
 - C3 [2025 半年，2025-08-14](https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm)
 - C4 [2025 九月，2025-11-14](https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm)，附注 11、26、27。
 - C5 [2025 全年，2026-02-26](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000024/a2025q4consolidatedreport-.htm)，附注 11、17、27、28、30。
+
+
+## 跨年对照补充来源
+
+使用 C1–C5 和以下合并报表的 Net Revenue、Cash Flow Information。第四季用全年减九月累计，第三季用九月减半年累计。按表内符号保留承包商与设备商应付调整。D3 附注 20、26、27、29 分别用于核对收入、激励和购建。C2 的 SEC 受理日为 2025-05-15。
+
+- D1 [2024 半年，2024-08-14](https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm)
+- D2 [2024 九月，2024-11-14](https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm)
+- D3 [2026 第一季，2026-05-15](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/a2026q1consolidatedreport-.htm)
+- D4 [2025-02-10 一月营收](https://pr.tsmc.com/english/news/3204)
+- D5 [2026-02-10 一月营收](https://pr.tsmc.com/english/news/3284)
+- D6 [2026-02-10 董事会第 4 案](https://pr.tsmc.com/system/files/newspdf/attachment/ff0a650a64a68ff7d9a81ead13478001b1c04069/0210%20board%20meeting%20%28E%29_final_V2_wmn.pdf)
+- D7 [2026-05-12 董事会第 3 案](https://pr.tsmc.com/system/files/newspdf/attachment/c6f30497f723637b3980611ca07f8c0cbf24abde/0512%20board%20meeting%20%28E%29_final_wmn.pdf)
